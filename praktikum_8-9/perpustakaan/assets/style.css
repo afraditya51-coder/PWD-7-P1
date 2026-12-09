@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f5f5f5; color: #333; margin: 0; padding: 40px 20px; }
+.container { max-width: 1100px; margin: auto; }
+.kartu { max-width: 650px; background: #fff; padding: 30px; border: 1px solid #e5e5e5; border-radius: 8px; }
+.table-container { background: #fff; border: 1px solid #e5e5e5; border-radius: 8px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 850px; font-size: 14px; }
+th { background: #f0f0f0; }
+th, td { padding: 14px; border-bottom: 1px solid #eee; text-align: center; }
+.deskripsi { text-align: left; line-height: 1.5; max-width: 280px; }
+img { width: 65px; border-radius: 4px; }
+label { display: block; margin: 16px 0 8px; font-size: 14px; font-weight: bold; }
+input, textarea { width: 100%; padding: 11px; border: 1px solid #ddd; border-radius: 5px; font: 14px Arial, sans-serif; }
+textarea { min-height: 110px; resize: vertical; }
+.tombol { display: inline-block; padding: 9px 14px; border: none; border-radius: 5px; background: #eee; color: #333; font-size: 14px; text-decoration: none; cursor: pointer; }
+.utama { background: #333; color: #fff; }
+.hapus { background: #fce8e8; color: #c0392b; }
+.aksi { white-space: nowrap; }
+.aksi form { display: inline; }
+.error { color: #c0392b; }
